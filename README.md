@@ -5,9 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prysm228555.neocities.org">🌐 Website</a>
-  •
-  <a href="https://prysm228555.neocities.org/blog">📝 Blog</a>
+  <a href="https://prysm228555.fr">🌐 Website</a>
   •
   <a href="mailto:chevalier.maxence@proton.me">📫 Contact</a>
 </p>
